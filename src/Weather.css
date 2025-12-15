@@ -1,0 +1,155 @@
+.Container {
+  
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+.card1 {
+  background-image: url("file:///c%3A/Users/skeer/weatherapp//src/assets/card1bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 25px;
+  padding: 20px;
+  width: 96%;
+  margin: auto;
+  margin-top: 50px;
+}
+.leftcard{
+  width: 48%;
+}
+
+.location {
+  font-size: 20px;
+  background-color: rgba(60,60,60,0.5);
+  padding: 8px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+ 
+}
+
+.locIcon {
+  height: 25px;
+    width: 25px;
+  margin-right: 5px;
+  border-radius: 50%;
+    vertical-align: middle;
+}
+
+
+.celciusBox {
+  background-color: rgba(40,40,40,0.5);
+  padding: 20px 5px 20px 5px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.bigTemp {
+  font-size: 80px;
+  margin: 0;
+}
+
+.weades {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: -10px;
+  text-align: center;
+}
+
+.descText {
+  margin-top: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+
+.smallCardRow {
+  display: flex;
+  gap: 20px;
+  justify-content: center; 
+  flex-wrap: wrap;         
+  margin-top: 10px;
+}
+
+.smallCard {
+  background-color: rgba(40,40,40,0.5);
+  padding: 20px;
+  border-radius: 20px;
+  flex: 1 1 200px;    
+  max-width: 260px;   
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.iconSmall {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.smallCard h3 {
+  margin: 8px 0 6px;
+  font-size: 18px;
+}
+
+.smallCard p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+.dateandquote{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+    background-color: rgba(40,40,40,0.5);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    border-radius: 20px;
+    padding: 10px;
+}
+.rightcard{
+  width: 48%;
+  float: right;
+  margin-top: -770px;
+}
+.hourlyforecast{
+  background-color: rgba(40,40,40,0.5);
+  padding: 8px;
+  padding-bottom: 0px;
+  border-radius: 20px;
+  margin-bottom: 5px;
+  text-align: center;
+  font-size: 20px;
+}
+.dailyforecast{
+  background-color: rgba(40,40,40,0.5);
+  padding: 8px;
+  border-radius: 20px;
+  margin-bottom: 5px;
+  text-align: center;
+  font-size: 20px;
+}
+.hourlyBoxes, .dailyBoxes {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 10px;
+
+}
+.hourlybox1, .dailybox1, .hourlybox2, .dailybox2, .hourlybox3, .dailybox3, .hourlybox4, .dailybox4, .hourlybox5, .dailybox5, .hourlybox6, .dailybox6 {
+  background-color: rgba(60,60,60,0.5);
+  padding: 10px 20px;
+  border-radius: 15px;
+  min-width: 80px;
+  text-align: center;
+}
+.hourlyicon, .dailyicon{
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  margin-bottom: -20px;
+}
