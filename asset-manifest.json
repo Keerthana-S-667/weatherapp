@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/weatherapp/static/css/main.1e5f3425.css",
+    "main.js": "/weatherapp/static/js/main.12d19f8c.js",
+    "static/js/453.c5fe007e.chunk.js": "/weatherapp/static/js/453.c5fe007e.chunk.js",
+    "static/media/raingif.gif": "/weatherapp/static/media/raingif.4a623d21623a0d341557.gif",
+    "static/media/cloud.gif": "/weatherapp/static/media/cloud.f0c059169727847a01ab.gif",
+    "static/media/sunny.gif": "/weatherapp/static/media/sunny.4f066df8d663fc47db48.gif",
+    "static/media/default.jpg": "/weatherapp/static/media/default.3cc7c9d02d2aeaf5a930.jpg",
+    "static/media/mist.gif": "/weatherapp/static/media/mist.67c5756c2cfd3912bd01.gif",
+    "static/media/card1bg.jpg": "/weatherapp/static/media/card1bg.6a2cf8273a53cc60112f.jpg",
+    "index.html": "/weatherapp/index.html",
+    "main.1e5f3425.css.map": "/weatherapp/static/css/main.1e5f3425.css.map",
+    "main.12d19f8c.js.map": "/weatherapp/static/js/main.12d19f8c.js.map",
+    "453.c5fe007e.chunk.js.map": "/weatherapp/static/js/453.c5fe007e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e5f3425.css",
+    "static/js/main.12d19f8c.js"
+  ]
+}
